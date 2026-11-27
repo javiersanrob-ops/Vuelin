@@ -1,0 +1,817 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    color: #111;
+    background: #fff;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+h1,
+h2,
+h3,
+h4,
+.menu,
+.pestanas,
+button {
+    font-family: "Arial Narrow", Arial, sans-serif;
+}
+
+.contenedor {
+    width: 90%;
+    max-width: 1296px;
+    margin: 0 auto;
+}
+
+.fila {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
+
+h2 {
+    margin: 0;
+    font-size: 36px;
+    font-weight: normal;
+}
+
+.boton-borde,
+.boton-amarillo,
+.boton-blanco {
+    display: inline-block;
+    padding: 10px 18px;
+    border-radius: 22px;
+    font-size: 14px;
+    font-weight: bold;
+    text-align: center;
+}
+
+.boton-borde {
+    border: 1px solid #111;
+}
+
+.boton-amarillo {
+    background: #ffe600;
+}
+
+.boton-blanco {
+    background: #fff;
+    color: #111;
+}
+
+/* Cabecera */
+.hero {
+    min-height: 775px;
+    padding: 25px 0 50px;
+    color: #fff;
+    background-image: url("img/hero.jpg");
+    background-position: center;
+    background-size: cover;
+}
+
+.menu {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.menu-izq,
+.menu-der {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.menu-izq {
+    width: 40%;
+}
+
+.menu-der {
+    width: 45%;
+    justify-content: flex-end;
+}
+
+.menu a {
+    color: #fff;
+    white-space: nowrap;
+}
+
+.logo,
+.f-logo {
+    font-size: 40px;
+    font-weight: bold;
+    letter-spacing: -2px;
+    white-space: nowrap;
+}
+
+.logo span,
+.f-logo span {
+    color: #ffe600;
+    font-size: 14px;
+    vertical-align: top;
+}
+
+.menu-der .accede {
+    padding: 10px 24px;
+    border-radius: 18px;
+    background: #ffe600;
+    color: #111;
+}
+
+.pestanas {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin: 105px 0 22px;
+}
+
+.pestanas a {
+    padding: 10px 22px;
+    border-radius: 18px;
+    background: #fff;
+    color: #111;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.pestanas a.activa {
+    background: #000;
+    color: #fff;
+}
+
+.buscador {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    width: 95%;
+    margin: 0 auto;
+    padding: 10px;
+    border-radius: 36px;
+    background: #fff;
+    color: #111;
+}
+
+.campo {
+    width: 14%;
+    height: 52px;
+    padding: 0 12px;
+    border-left: 1px solid #ddd;
+}
+
+.campo.primero {
+    width: 18%;
+    padding-left: 20px;
+    border-left: 0;
+}
+
+.campo.ancho {
+    width: 22%;
+}
+
+.campo.pasajeros {
+    width: 18%;
+}
+
+.campo label {
+    display: block;
+    margin: 6px 0;
+    color: #444;
+    font-size: 12px;
+}
+
+.campo input {
+    width: 100%;
+    padding: 0;
+    border: 0;
+    font-size: 14px;
+}
+
+.campo .valor {
+    margin: 6px 0 0;
+    font-size: 15px;
+}
+
+.campo .valor strong {
+    font-size: 21px;
+    font-weight: normal;
+}
+
+.buscador button {
+    min-height: 44px;
+    margin: 0 6px;
+    padding: 0 22px;
+    border: 0;
+    border-radius: 22px;
+    background: #ffe600;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.hero-texto {
+    max-width: 650px;
+    margin: 98px 0 0 8%;
+}
+
+.etiqueta {
+    display: inline-block;
+    margin: 0;
+    padding: 2px 8px;
+    background: #fff;
+    color: #111;
+    font-size: 22px;
+}
+
+.hero-texto h1 {
+    margin: 0 0 28px;
+    font-size: 44px;
+    line-height: 1.2;
+}
+
+.hero-texto h1 span {
+    padding: 0 8px;
+    background: #fff;
+    color: #111;
+}
+
+.hero-texto .boton-blanco {
+    color: #111;
+}
+
+/* Ofertas */
+.ofertas {
+    padding-top: 55px;
+}
+
+.titulo-fila {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 26px;
+}
+
+.titulo-fila select {
+    width: 240px;
+    height: 36px;
+    padding: 0 12px;
+    border: 1px solid #333;
+    border-radius: 18px;
+    background: #fff;
+    font-size: 15px;
+}
+
+.oferta {
+    width: 23%;
+    overflow: hidden;
+    padding-bottom: 16px;
+    border: 1px solid #ddd;
+    border-radius: 14px;
+    margin-bottom: 24px;
+}
+
+.oferta img {
+    display: block;
+    width: 100%;
+    height: 160px;
+    object-fit: cover;
+}
+
+.oferta h3 {
+    margin: 16px 16px 6px;
+    font-size: 22px;
+    font-weight: normal;
+}
+
+.precio {
+    margin: 0 16px 14px;
+    font-size: 22px;
+}
+
+.precio span {
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.oferta .boton-borde {
+    margin-left: 16px;
+}
+
+/* Vueling Club */
+.club {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-top: 90px;
+    padding-bottom: 30px;
+}
+
+.club-texto {
+    width: 55%;
+    padding-top: 40px;
+}
+
+.club-texto h2 {
+    max-width: 640px;
+    margin-bottom: 30px;
+    font-size: 40px;
+    font-weight: bold;
+    line-height: 1.4;
+}
+
+.club-texto p {
+    margin: 0 0 24px;
+    font-size: 17px;
+    line-height: 24px;
+}
+
+.club-foto {
+    position: relative;
+    width: 42%;
+}
+
+.club-foto img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 50%;
+}
+
+.estreno {
+    position: absolute;
+    top: 68%;
+    left: -22px;
+    width: 170px;
+    height: 170px;
+    padding: 54px 20px 20px;
+    border-radius: 50%;
+    background: #ffe600;
+    font-size: 21px;
+    font-weight: bold;
+    line-height: 28px;
+    text-align: center;
+    transform: rotate(-10deg);
+}
+
+/* Servicios */
+.completa {
+    padding-top: 80px;
+}
+
+.completa h2,
+.ideas h2,
+.interesar h2 {
+    margin-bottom: 26px;
+}
+
+.tarjeta-gris {
+    width: 31%;
+    overflow: hidden;
+    padding-bottom: 16px;
+    border-radius: 18px;
+    margin-bottom: 24px;
+    background: #f6f6f6;
+}
+
+.tarjeta-gris img {
+    display: block;
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+}
+
+.tarjeta-gris h3 {
+    margin: 16px 16px 6px;
+    font-size: 17px;
+}
+
+.tarjeta-gris p {
+    min-height: 40px;
+    margin: 0 16px 22px;
+    color: #444;
+    font-size: 13px;
+    line-height: 20px;
+}
+
+.tarjeta-gris .boton-borde {
+    margin-left: 16px;
+}
+
+/* Ideas */
+.ideas {
+    padding-top: 60px;
+}
+
+.idea-grande {
+    display: flex;
+    align-items: flex-end;
+    width: 49%;
+    height: 500px;
+    padding: 16px;
+    border-radius: 18px;
+    background-image: url("img/navidad.jpg");
+    background-position: center;
+    background-size: cover;
+}
+
+.ideas-der {
+    display: flex;
+    align-content: space-between;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    width: 49%;
+}
+
+.idea-ancha {
+    display: flex;
+    align-items: flex-end;
+    width: 100%;
+    height: 238px;
+    padding: 16px;
+    border-radius: 18px;
+    margin-bottom: 24px;
+    background-image: url("img/otono.jpg");
+    background-position: center;
+    background-size: cover;
+}
+
+.idea-peque {
+    display: flex;
+    align-items: flex-end;
+    width: 48%;
+    height: 238px;
+    padding: 16px;
+    border-radius: 18px;
+    background-position: center;
+    background-size: cover;
+}
+
+.idea-peque.familia {
+    background-image: url("img/familia.jpg");
+}
+
+.idea-peque.finde {
+    background-image: url("img/finde.jpg");
+}
+
+.ideas p {
+    margin: 0;
+}
+
+.ideas p span {
+    display: inline-block;
+    padding: 4px 8px;
+    background: #fff;
+    font-size: 19px;
+}
+
+/* Contenido destacado */
+.interesar {
+    padding-top: 60px;
+    padding-bottom: 70px;
+}
+
+.banner {
+    width: 23%;
+    overflow: hidden;
+    border-radius: 18px;
+    margin-bottom: 24px;
+}
+
+.banner-grande {
+    width: 49%;
+    border: 1px solid #ddd;
+}
+
+.banner img {
+    display: block;
+    width: 100%;
+    height: 240px;
+    object-fit: cover;
+}
+
+.logo-banner {
+    margin: 0;
+    padding: 22px 0;
+    color: #1c3f73;
+    font-size: 24px;
+    text-align: center;
+}
+
+/* Ventajas */
+.porque {
+    padding: 70px 0 60px;
+    background: #f6f6f6;
+    text-align: center;
+}
+
+.porque h2 {
+    margin-bottom: 30px;
+}
+
+.motivo {
+    width: 32%;
+    margin-bottom: 20px;
+}
+
+.motivo img {
+    width: 64px;
+    height: 64px;
+    object-fit: contain;
+}
+
+.motivo h3 {
+    margin: 12px 0 10px;
+    font-size: 28px;
+    font-weight: normal;
+}
+
+.motivo p {
+    margin: 0;
+    color: #444;
+    font-size: 15px;
+}
+
+/* Pie de página */
+footer {
+    padding: 40px 0 30px;
+    background: #000;
+    color: #fff;
+}
+
+footer a {
+    color: #fff;
+}
+
+.f-logo {
+    width: 11%;
+    font-size: 36px;
+}
+
+.f-logo span {
+    font-size: 11px;
+}
+
+.f-col1,
+.f-col2,
+.f-col3,
+.f-der {
+    margin-bottom: 24px;
+}
+
+.f-col1 {
+    width: 18%;
+}
+
+.f-col2 {
+    width: 18%;
+}
+
+.f-col3 {
+    width: 20%;
+}
+
+.f-der {
+    width: 29%;
+}
+
+footer h4 {
+    margin: 0 0 24px;
+    font-size: 19px;
+    font-weight: normal;
+}
+
+.f-col1 a,
+.f-col2 a,
+.f-col3 a {
+    display: block;
+    margin-bottom: 16px;
+    font-size: 14px;
+    line-height: 21px;
+}
+
+.boton-borde-blanco {
+    display: inline-block;
+    padding: 12px 22px;
+    border: 1px solid #fff;
+    border-radius: 22px;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.f-redes,
+.f-movil {
+    margin-top: 40px;
+}
+
+.red,
+.tienda {
+    display: inline-block;
+    margin: 0 8px 8px 0;
+    text-align: center;
+}
+
+.red {
+    width: 30px;
+    line-height: 30px;
+    border-radius: 6px;
+    background: #fff;
+    color: #000;
+    font-weight: bold;
+}
+
+.tienda {
+    padding: 10px 12px;
+    border: 1px solid #888;
+    border-radius: 6px;
+    font-size: 12px;
+}
+
+.skytrax {
+    display: block;
+    max-width: 100%;
+    margin-top: 40px;
+}
+
+.copy {
+    margin: 30px 0 8px;
+    font-size: 11px;
+}
+
+.legal a {
+    display: inline-block;
+    margin: 0 14px 8px 0;
+    font-size: 11px;
+}
+
+/* Adaptación a pantallas pequeñas */
+@media (max-width: 1000px) {
+    .menu {
+        justify-content: center;
+    }
+
+    .menu-izq,
+    .menu-der {
+        justify-content: center;
+        width: 100%;
+        margin-top: 12px;
+    }
+
+    .pestanas {
+        margin-top: 50px;
+    }
+
+    .buscador .campo {
+        width: 31%;
+        margin-bottom: 8px;
+        border-left: 0;
+    }
+
+    .buscador button {
+        width: 100%;
+    }
+
+    .hero-texto {
+        margin-left: 5%;
+    }
+
+    footer .f-logo,
+    footer .f-col1,
+    footer .f-col2,
+    footer .f-col3,
+    footer .f-der {
+        width: 30%;
+    }
+}
+
+@media (max-width: 650px) {
+    .contenedor {
+        width: 94%;
+    }
+
+    h2 {
+        font-size: 30px;
+    }
+
+    .hero {
+        min-height: 0;
+        padding-bottom: 45px;
+    }
+
+    .menu-izq {
+        display: none;
+    }
+
+    .menu-der {
+        gap: 8px;
+        font-size: 12px;
+    }
+
+    .logo {
+        font-size: 34px;
+    }
+
+    .pestanas {
+        margin-top: 40px;
+    }
+
+    .pestanas a {
+        padding: 9px 12px;
+        font-size: 12px;
+    }
+
+    .buscador {
+        width: 100%;
+        border-radius: 20px;
+    }
+
+    .buscador .campo {
+        width: 48%;
+        height: 60px;
+        padding: 6px;
+    }
+
+    .hero-texto {
+        margin: 45px 0 0;
+    }
+
+    .etiqueta {
+        font-size: 16px;
+    }
+
+    .hero-texto h1 {
+        font-size: 34px;
+    }
+
+    .oferta,
+    .tarjeta-gris,
+    .idea-grande,
+    .ideas-der,
+    .banner,
+    .banner-grande {
+        width: 100%;
+        margin-bottom: 24px;
+    }
+
+    .club {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .club-texto,
+    .club-foto {
+        width: 100%;
+    }
+
+    .club-texto {
+        padding-top: 0;
+    }
+
+    .club-foto img {
+        width: 100%;
+    }
+
+    .idea-grande {
+        height: 320px;
+    }
+
+    .ideas-der {
+        height: auto;
+    }
+
+    .idea-ancha {
+        height: 180px;
+    }
+
+    .idea-peque {
+        height: 180px;
+    }
+
+    .motivo {
+        width: 100%;
+    }
+
+    footer .f-logo,
+    footer .f-col1,
+    footer .f-col2,
+    footer .f-col3,
+    footer .f-der {
+        width: 48%;
+    }
+
+    footer .f-der {
+        width: 100%;
+    }
+}

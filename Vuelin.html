@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vueling</title>
+  <link rel="stylesheet" href="Vuelin.Css">
+</head>
+<body>
+
+ CABECERA CON IMAGEN
+    <header class="hero">
+        <div class="contenedor">
+
+         Menú superior
+            <nav class="menu">
+                <div class="menu-izq">
+                    <a href="#">RESERVAR</a>
+                    <a href="#">OFERTAS Y DESTINOS</a>
+                    <a href="#">MIS VIAJES</a>
+                    <a href="#">CHECK-IN</a>
+                    <a href="#">ESTADO VUELOS</a>
+                </div>
+                <div class="logo">vueling<span>●</span></div>
+                <div class="menu-der">
+                    <a href="#">INFO VIAJE</a>
+                    <a href="#">AYUDA</a>
+                    <a href="#">VUELING CLUB</a>
+                    <a href="#">ES | EUR</a>
+                    <a href="#" class="accede">ACCEDE</a>
+                </div>
+            </nav>
+
+         Pestañas
+            <div class="pestanas">
+                <a href="#" class="activa">VUELOS</a>
+                <a href="#">VUELO + HOTEL</a>
+                <a href="#">HOTELES</a>
+                <a href="#">COCHES</a>
+            </div>
+
+            <!-- Buscador -->
+            <form class="buscador" aria-label="Buscar vuelos">
+                <div class="campo primero">
+                    <label>De</label>
+                    <p class="valor"><strong>AGP</strong> Málaga</p>
+                </div>
+                <div class="campo ancho">
+                    <label for="destino">A</label>
+                    <input id="destino" type="text" placeholder="Ciudad, país o aeropuerto">
+                </div>
+                <div class="campo fecha">
+                    <label for="fecha-ida">Ida</label>
+                    <input id="fecha-ida" type="text" placeholder="DD/MM/YYYY">
+                </div>
+                <div class="campo fecha2">
+                    <label for="fecha-vuelta">Vuelta</label>
+                    <input id="fecha-vuelta" type="text" placeholder="DD/MM/YYYY">
+                </div>
+                <div class="campo pasajeros">
+                    <label>1 Adulto , 0 Niños , 0 Bebés</label>
+                    <p class="valor">1 Pasajero</p>
+                </div>
+                <button type="submit">BUSCAR</button>
+            </form>
+
+         Texto principal
+            <div class="hero-texto">
+                <p class="etiqueta">TU CUENTA ATRÁS EMPIEZA EN LAS NUBES</p>
+                <h1><span>DESPIDE EL 2026 VOLANDO A TU CIUDAD FAVORITA</span></h1>
+                <a href="#" class="boton-blanco">¡RESERVA YA!</a>
+            </div>
+
+        </div>
+    </header>
+
+    <main>
+
+     OFERTAS DESDE
+        <section class="contenedor ofertas">
+            <div class="titulo-fila">
+                <h2>OFERTAS DESDE</h2>
+                <select aria-label="Selecciona la ciudad de salida">
+                    <option>Málaga</option>
+                    <option>Madrid</option>
+                    <option>Barcelona</option>
+                </select>
+            </div>
+
+            <div class="fila">
+                <div class="oferta">
+                    <img src="img/palma.jpg" alt="Palma de Mallorca">
+                    <h3>PALMA (MALLORCA)</h3>
+                    <p class="precio"><span>Desde</span> 13 €</p>
+                    <a href="#" class="boton-borde">RESERVAR</a>
+                </div>
+                <div class="oferta">
+                    <img src="img/grancanaria.jpg" alt="Gran Canaria">
+                    <h3>GRAN CANARIA</h3>
+                    <p class="precio"><span>Desde</span> 23 €</p>
+                    <a href="#" class="boton-borde">RESERVAR</a>
+                </div>
+                <div class="oferta">
+                    <img src="img/tenerife.jpg" alt="Tenerife Norte">
+                    <h3>TENERIFE (NORTE)</h3>
+                    <p class="precio"><span>Desde</span> 31 €</p>
+                    <a href="#" class="boton-borde">RESERVAR</a>
+                </div>
+                <div class="oferta ultima">
+                    <img src="img/ibiza.jpg" alt="Ibiza">
+                    <h3>IBIZA</h3>
+                    <p class="precio"><span>Desde</span> 53 €</p>
+                    <a href="#" class="boton-borde">RESERVAR</a>
+                </div>
+            </div>
+        </section>
+
+    VUELING CLUB
+        <section class="contenedor club">
+            <div class="club-texto">
+                <h2>YA ESTÁ AQUÍ EL NUEVO VUELING CLUB</h2>
+                <p>Sube de nivel y desbloquea nuevas ventajas para viajar mejor, sigue acumulando Avios y descubre cómo volar gratis. Y además, ¡disfruta de promociones exclusivas!</p>
+                <a href="#" class="boton-amarillo">APÚNTATE GRATIS</a>
+            </div>
+            <div class="club-foto">
+                <img src="img/club.jpg" alt="Vueling Club">
+                <div class="estreno">¡ESTAMOS DE ESTRENO!</div>
+            </div>
+        </section>
+
+     COMPLETA TU VIAJE
+        <section class="contenedor completa">
+            <h2>COMPLETA TU VIAJE</h2>
+            <div class="fila">
+                <div class="tarjeta-gris">
+                    <img src="img/alojamiento.jpg" alt="Alojamiento">
+                    <h3>Tu alojamiento ideal</h3>
+                    <p>Aprovecha los descuentos de Vueling Hotels by Booking.com y suma 3 Avios por cada 1 €.</p>
+                    <a href="#" class="boton-borde">RESERVAR ALOJAMIENTO</a>
+                </div>
+                <div class="tarjeta-gris">
+                    <img src="img/coche.jpg" alt="Coche">
+                    <h3>Coge el volante y explora</h3>
+                    <p>Compara entre un montón de opciones y precios con Vueling Cars y suma Avios.</p>
+                    <a href="#" class="boton-borde">ALQUILAR COCHE</a>
+                </div>
+                <div class="tarjeta-gris ultima">
+                    <img src="img/vuelohotel.jpg" alt="Vuelo + hotel">
+                    <h3>Vuelo + hotel</h3>
+                    <p>Todo lo que necesitas para tus vacaciones en una sola reserva. Además, ¡consigue Avios extra!</p>
+                    <a href="#" class="boton-borde">BUSCAR OFERTAS</a>
+                </div>
+            </div>
+        </section>
+
+     ¿NECESITAS IDEAS?
+        <section class="contenedor ideas">
+            <h2>¿NECESITAS IDEAS?</h2>
+            <div class="fila">
+                <div class="idea-grande">
+                    <p><span>MERCADOS DE NAVIDAD</span></p>
+                </div>
+                <div class="ideas-der">
+                    <div class="idea-ancha">
+                        <p><span>PERFECTOS PARA OTOÑO</span></p>
+                    </div>
+                    <div class="idea-peque familia">
+                        <p><span>EN FAMILIA</span></p>
+                    </div>
+                    <div class="idea-peque finde">
+                        <p><span>DE FINDE</span></p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    TE PUEDE INTERESAR
+        <section class="contenedor interesar">
+            <h2>TE PUEDE INTERESAR</h2>
+            <div class="fila">
+                <div class="banner banner-grande">
+                    <img src="img/rioja.jpg" alt="La Rioja">
+                    <p class="logo-banner">La Rioja</p>
+                </div>
+                <div class="banner banner-peque borde">
+                    <img src="img/hannover.jpg" alt="Hannover">
+                    <p class="logo-banner">hannover airport</p>
+                </div>
+                <div class="banner banner-peque ultima">
+                    <img src="img/venecia.jpg" alt="Venecia">
+                </div>
+            </div>
+        </section>
+
+    ¿POR QUÉ RESERVAR? 
+        <section class="porque">
+            <div class="contenedor">
+                <h2>¿POR QUÉ RESERVAR A TRAVÉS DE NUESTRA WEB O APP?</h2>
+                <div class="fila">
+                    <div class="motivo">
+                        <img src="img/icono-gestion.png" alt="Sin gastos">
+                        <h3>SIN GASTOS DE GESTIÓN</h3>
+                        <p>Ni por la reserva, ni por el método de pago.</p>
+                    </div>
+                    <div class="motivo">
+                        <img src="img/icono-respondemos.png" alt="Ayuda">
+                        <h3>TE RESPONDEMOS</h3>
+                        <p>Si necesitas ayuda, habla directamente con nosotros.</p>
+                    </div>
+                    <div class="motivo">
+                        <img src="img/icono-avios.png" alt="Avios">
+                        <h3>SUMA AVIOS, VUELA GRATIS</h3>
+                        <p>Únete a Vueling Club y disfruta de todas las ventajas.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    PIE DE PÁGINA
+    <footer>
+        <div class="contenedor">
+            <div class="fila">
+                <div class="f-logo">vueling<span>●</span></div>
+
+                <div class="f-col1">
+                    <h4>CONÓCENOS</h4>
+                    <a href="#">¿Quiénes somos?</a>
+                    <a href="#">Sala de prensa</a>
+                    <a href="#">Ciudades</a>
+                    <a href="#">Países</a>
+                    <a href="#">Black Friday</a>
+                    <a href="#">Sostenibilidad</a>
+                    <a href="#">Flota</a>
+                    <a href="#">Trabaja con nosotros</a>
+                </div>
+
+                <div class="f-col2">
+                    <h4>TE AYUDAMOS</h4>
+                    <a href="#">Centro de ayuda</a>
+                    <a href="#">Tarifas de los servicios adicionales al vuelo</a>
+                    <a href="#">Por qué reservar en Vueling.com</a>
+                    <a href="#">Accesibilidad</a>
+                </div>
+
+                <div class="f-col3">
+                    <h4>PARA PROFESIONALES</h4>
+                    <a href="#">Agencias</a>
+                    <a href="#">Grupos</a>
+                    <a href="#">Empresas</a>
+                    <a href="#">Anúnciate con Vueling</a>
+                </div>
+
+                <div class="f-der">
+                    <h4>¿QUIERES RECIBIR MÁS OFERTAS EN TU EMAIL?</h4>
+                    <a href="#" class="boton-borde-blanco">¡APÚNTATE!</a>
+
+                    <div class="f-redes">
+                        <h4>SÍGUENOS</h4>
+                        <span class="red">f</span><span class="red">▶</span><span class="red">◎</span><span class="red">X</span>
+                    </div>
+                    <div class="f-movil">
+                        <h4>LLÉVANOS EN TU MÓVIL</h4>
+                        <span class="tienda">Google Play</span><span class="tienda">App Store</span>
+                    </div>
+                </div>
+            </div>
+
+            <img src="img/skytrax.png" alt="Skytrax 2026" class="skytrax">
+
+            <p class="copy"><strong>© 2026 Vueling Airlines SA</strong></p>
+            <p class="legal">
+                <a href="#">Contactus@vueling.com</a>
+                <a href="#">Condiciones de uso de la web</a>
+                <a href="#">Mapa web</a>
+                <a href="#">Política de cookies</a>
+                <a href="#">Política de privacidad</a>
+                <a href="#">Condiciones de transporte</a>
+                <a href="#">Junta General de Accionistas</a>
+                <a href="#">Declaración sobre esclavitud y tráfico de seres humanos</a>
+            </p>
+        </div>
+    </footer>
+
+</body>
+</html>
